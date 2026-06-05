@@ -358,4 +358,4 @@ GitHub: https://github.com/adityaingole1550
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License - see the LICENSE file for details.
